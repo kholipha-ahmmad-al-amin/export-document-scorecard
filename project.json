@@ -1,0 +1,17 @@
+{
+  "number": 540,
+  "name": "export-document-scorecard",
+  "title": "Export Document Scorecard",
+  "niche": "export document completeness checking",
+  "target_user": "export businesses",
+  "primary_skill": "Python document validation",
+  "secondary_skills": "Scorecard, validation, documentation, privacy-aware sample data",
+  "stack": "python",
+  "kind": "python",
+  "workflow": "combine evidence into an explainable readiness or health score for export document completeness checking.",
+  "input_data": "metric records",
+  "expected_output": "scorecard with component breakdown",
+  "uniqueness": "Domain export-document addresses export document completeness checking; workflow scorecard uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 54,
+  "workflow_index": 10
+}
